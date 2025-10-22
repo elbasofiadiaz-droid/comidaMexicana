@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fuego & Sazón | Inicio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-dark">
+  <!-- NAV -->
+  <header class="nav">
+    <a class="logo" href="index.html">Fuego & Sazón</a>
+    <button id="btnMenu" class="btn-ghost" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="menu" class="menu" aria-label="Menú principal">
+      <a class="active" href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO con fuego -->
+<section class="hero hero-cover">
+  <video class="fondo-fuego" autoplay muted loop playsinline poster="img/hero.jpg">
+    <source src="img/fuego video.mp4" type="video/mp4" />
+    <!-- Si el video no carga, queda el poster hero.jpg -->
+  </video>
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>🔥 Fuego & Sazón 🔥</h1>
+    <p>Carne asada al carbón, tacos auténticos y el sabor de México en cada bocado.</p>
+    <div class="acciones">
+      <a class="btn" href="menu.html">Ver menú</a>
+      <a class="btn secundario" href="contacto.html">Ubicación</a>
+    </div>
+  </div>
+</section>
+
+  <!-- GALERÍA DESTACADA -->
+  <main class="contenedor">
+    <h2>Recomendaciones</h2>
+    <div class="grid cards-3">
+      <article class="card">
+        <img src="img/tacos-al-pastor-mexican.jpg" alt="Tacos al pastor" />
+        <div class="card-body">
+          <h3>Tacos al Pastor</h3>
+          <p>Adobo tradicional con piña y cilantro.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/burrito.jpg" alt="Burrito de Carne Asada" />
+        <div class="card-body">
+          <h3>Burrito de Carne Asada</h3>
+          <p>Carne al carbón con frijoles y guacamole.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="img/Pozole rojo.jpg" alt="Pozole rojo" />
+        <div class="card-body">
+          <h3>Pozole Rojo</h3>
+          <p>Maíz cacahuazintle, carne y orégano.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 • Fuego & Sazón</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

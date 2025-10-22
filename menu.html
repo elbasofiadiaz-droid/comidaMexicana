@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuego & Sazón | Menú</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0b0b0b;--text:#f5f5f5;--muted:#cfcfcf;--border:#242424;--card:#141414;--accent:#22c55e;--primary:#e11d48;}
+  *{box-sizing:border-box} html,body{margin:0}
+  body{background:var(--bg);color:var(--text);font:500 16px/1.6 "Poppins",system-ui,sans-serif}
+  header{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:#000;border-bottom:1px solid var(--border)}
+  .logo{color:var(--primary);font-weight:700;text-decoration:none}
+  nav a{color:var(--text);text-decoration:none;margin-left:12px}
+  .wrap{max-width:760px;margin:28px auto;padding:0 14px}
+  h1{margin:0 0 10px;color:var(--primary);font-size:28px;text-align:center}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;margin:16px 0;padding:12px 14px}
+  .h{font-weight:700;margin:2px 0 10px}
+  ul{list-style:none;margin:0;padding:0}
+  li{padding:10px 0;border-bottom:1px dashed var(--border)}
+  li:last-child{border-bottom:0}
+  .row{display:flex;gap:10px;align-items:baseline}
+  .name{font-weight:700}
+  .dots{flex:1;border-bottom:1px dotted #3a3a3a;height:0;transform:translateY(-6px)}
+  .price{color:var(--accent);font-weight:700}
+  .desc{color:var(--muted);margin-top:4px;font-size:14px}
+  footer{border-top:1px solid var(--border);text-align:center;color:var(--muted);padding:18px 12px;margin-top:20px;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">Fuego & Sazón</a>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html" style="border:1px solid var(--border);padding:4px 8px;border-radius:8px;">Menú</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <h1>Nuestra Carta</h1>
+
+  <section class="card">
+    <div class="h">🔥 Parrilla</div>
+    <ul>
+      <li>
+        <div class="row"><span class="name">Carne asada al carbón</span><span class="dots"></span><span class="price">$8.90</span></div>
+        <div class="desc">Corte jugoso, sello al carbón.</div>
+      </li>
+      <li>
+        <div class="row"><span class="name">Fajitas mixtas</span><span class="dots"></span><span class="price">$9.50</span></div>
+        <div class="desc">Res y pollo con pimientos.</div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="h">🌮 Tacos</div>
+    <ul>
+      <li>
+        <div class="row"><span class="name">Al pastor</span><span class="dots"></span><span class="price">$3.50</span></div>
+        <div class="desc">Adobo, piña y cilantro.</div>
+      </li>
+      <li>
+        <div class="row"><span class="name">Asada</span><span class="dots"></span><span class="price">$3.80</span></div>
+        <div class="desc">Carbón, cebolla y limón.</div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="h">🌯 Burritos</div>
+    <ul>
+      <li>
+        <div class="row"><span class="name">Carne asada</span><span class="dots"></span><span class="price">$5.90</span></div>
+        <div class="desc">Carne al carbón, frijoles, guacamole.</div>
+      </li>
+      <li>
+        <div class="row"><span class="name">Mixto</span><span class="dots"></span><span class="price">$6.20</span></div>
+        <div class="desc">Pollo y res, chipotle suave.</div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <div class="h">🍹 Bebidas</div>
+    <ul>
+      <li>
+        <div class="row"><span class="name">Jamaica</span><span class="dots"></span><span class="price">$1.75</span></div>
+      </li>
+      <li>
+        <div class="row"><span class="name">Horchata</span><span class="dots"></span><span class="price">$1.75</span></div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer>© 2025 • Fuego & Sazón</footer>
+</body>
+</html>
